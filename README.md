@@ -1,6 +1,6 @@
 # CV — Mai Hoang Viet
 
-Live at **<http://cv.vietmh.asia>**
+Live at **<https://cv.vietmh.ap.vn>**
 
 LaTeX source for my CV, plus a GitHub Actions workflow that compiles it and publishes the PDF to GitHub Pages. Pushing a change to `src/cv.tex` on `main` is the whole release process.
 
